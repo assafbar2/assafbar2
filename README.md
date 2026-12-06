@@ -18,9 +18,9 @@ Enterprise deployments still run on 90-row spreadsheets between deal close and l
 
 ### QueueLab
 
-Can a miniature language model learn to investigate like a support engineer instead of guessing from the ticket?
+*Most AI support demos wrap a giant model. I fine-tuned a 1.7B model on Apple Silicon to stop guessing and check the records first.*
 
-As an open-source companion to *The Support Machine*, I built a deterministic support simulator and fine-tuned real LoRA adapters on 200 synthetic investigations. On 60 held-out synthetic scenarios, **SmolLM2 1.7B jumped from 0/60 to 53/60 evidence-backed decisions** (trained in 5 minutes on Apple Silicon) while cutting unsupported recommendations from 36/60 to 7/60. **Falcon 90M only reached 3/60** and failed the bar. Every raw trace, failure, and side-by-side before-and-after replay is public, with no install or API key needed.
+Built as an open-source companion to *The Support Machine*, QueueLab pairs a deterministic support simulator with real LoRA post-training on 200 synthetic investigations. In five minutes of local training, **SmolLM2 1.7B jumped from 0/60 to 53/60 evidence-backed decisions** on 60 held-out scenarios and cut unsupported recommendations from 36/60 to 7/60. **Falcon 90M stalled at 3/60** and failed the bar. Every raw trace, failure, and side-by-side before-and-after replay is public, with no install or API key needed.
 
 [Watch the before-and-after replay](https://assafbar2.github.io/queuelab/post-training/) · [Measured scorecard](https://github.com/assafbar2/queuelab/blob/main/reports/post-training-2026-11-20/README.md#measured-results) · [Code](https://github.com/assafbar2/queuelab)
 
