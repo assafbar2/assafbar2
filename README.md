@@ -8,11 +8,21 @@ The playbook, the science, quality and correctness evaluations, humans in the lo
 
 [Read the Second Edition](https://assafbar2.github.io/the-support-machine/book.html) · [Install the AI skill and chat with the book](https://assafbar2.github.io/the-support-machine/skill.html) · [Code](https://github.com/assafbar2/the-support-machine)
 
-### Promise Ledger
+### NominalX
 
-Engineering closed the ticket. The customer still can’t see the button. I built Promise Ledger to catch that gap before an account team tells a customer, “It’s live.”
+*Sales says the account is green. Nothing is nominal until telemetry proves it.*
 
-[Try the demo](https://promise-ledger-chi.vercel.app/app) · [Code](https://github.com/assafbar2/promise-ledger)
+Enterprise deployments still run on 90-row spreadsheets between deal close and live support. NominalX replaces them with a zero-LLM, three-gate flight-readiness system built for SEs, FDEs, TAMs, and Support: **Flight Check** diffs what was sold against staging with non-waivable hard stops on auth and residency, **Static Fire** injects seven real failure modes until corruption hits 0%, and **Crew Drill** runs timed outage drills before signing a SHA-256 handover dossier and Day-1 runbook. Runs as a real CLI or right in the browser with no sign-up.
+
+[Launch Mission Control](https://nominalx.vercel.app) · [Thesis](https://github.com/assafbar2/nominalX/blob/main/THESIS.md) · [Code](https://github.com/assafbar2/nominalX)
+
+### QueueLab
+
+Can a miniature language model learn to investigate like a support engineer instead of guessing from the ticket?
+
+As an open-source companion to *The Support Machine*, I built a deterministic support simulator and fine-tuned real LoRA adapters on 200 synthetic investigations. On 60 held-out synthetic scenarios, **SmolLM2 1.7B jumped from 0/60 to 53/60 evidence-backed decisions** (trained in 5 minutes on Apple Silicon) while cutting unsupported recommendations from 36/60 to 7/60. **Falcon 90M only reached 3/60** and failed the bar. Every raw trace, failure, and side-by-side before-and-after replay is public, with no install or API key needed.
+
+[Watch the before-and-after replay](https://assafbar2.github.io/queuelab/post-training/) · [Measured scorecard](https://github.com/assafbar2/queuelab/blob/main/reports/post-training-2026-11-20/README.md#measured-results) · [Code](https://github.com/assafbar2/queuelab)
 
 ### Mainframe Lab
 
@@ -25,7 +35,8 @@ Write IBM assembly in your browser. Run one instruction, watch a register change
 ### Customer success & support
 
 - [The Support Machine](https://assafbar2.github.io/the-support-machine/): A field guide to running AI support. ([code](https://github.com/assafbar2/the-support-machine))
-- [QueueLab](https://assafbar2.github.io/queuelab/post-training/): An open-source companion to *The Support Machine*. Tests whether a small model can learn to check the records before giving advice. ([code](https://github.com/assafbar2/queuelab))
+- [NominalX](https://nominalx.vercel.app): Zero-LLM, three-gate flight-readiness system for enterprise deployments: Flight Check, Static Fire, Crew Drill, and signed handover dossiers. ([code](https://github.com/assafbar2/nominalX))
+- [QueueLab](https://assafbar2.github.io/queuelab/post-training/): Open-source support post-training experiment and companion to *The Support Machine* (SmolLM2 1.7B: 0/60 to 53/60 evidence-backed decisions). ([code](https://github.com/assafbar2/queuelab))
 - [Promise Ledger](https://promise-ledger-chi.vercel.app/app): Check whether a customer can use what shipped. ([code](https://github.com/assafbar2/promise-ledger))
 - [RECEIPT](https://github.com/assafbar2/receipt): Check what an agent did before retrying.
 - [Stage Manager (CALL-E)](https://assafbar2.github.io/customer-success-voice-signal-hackathon/): Call the account owner when a decision can’t wait. ([code](https://github.com/assafbar2/customer-success-voice-signal-hackathon))
