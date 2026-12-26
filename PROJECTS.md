@@ -31,6 +31,18 @@
 - **[Ada Quest](https://assafbar2.github.io/ada-quest/)**. Learn Ada and SPARK by finding bugs in small programs. [Source](https://github.com/assafbar2/ada-quest).
 - **[Logo](https://assafbar2.github.io/logo-v2/)**. A remake of the turtle programming environment from the early days of personal computing. [Source](https://github.com/assafbar2/logo-v2).
 
+## The Lab
+
+### Moonloop
+
+*Same luck. Different words.* An agent evaluation playground disguised as a slot machine. Play chips only.
+
+I told the agent to hold a seven. It held it for one spin, then let it go. If that mistake had won me 42 chips, would I have noticed?
+
+The **Journal** lets you check the decisions against the original instruction. **What if?** lets you change one rule and replay the same draws. In a scripted five-spin example, holding the first pair costs 4 chips. Waiting for a pair of moons earns 204. Both runs follow their instructions perfectly.
+
+That’s why I want two scores: **how the player did** and **whether the agent did its job**. A win alone can’t answer the second question.
+
 ## Games & simulations
 
 - **[Swarm](https://github.com/assafbar2/swarm)**. A 24-month customer-base simulation drawn as one continuous hand-drawn line: hatch up to 2,000 synthetic builders, make product or pricing moves, survive external shocks, and get a final report card.
