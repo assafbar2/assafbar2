@@ -63,7 +63,7 @@ Write IBM assembly in your browser. Run one instruction, watch a register change
 
 ### The Lab
 
-- [Moonloop](https://github.com/assafbar2/moonloop): An agent evaluation playground disguised as a slot machine. Give an agent instructions, inspect its decisions, then replay the same luck with different words. ([Lab notes](https://github.com/assafbar2/assafbar2/blob/main/PROJECTS.md#moonloop))
+- [Moonloop](https://moonloop-lab.vercel.app/): An agent evaluation playground disguised as a slot machine. Give an agent instructions, inspect its decisions, then replay the same luck with different words. ([code](https://github.com/assafbar2/moonloop) · [Lab notes](https://github.com/assafbar2/assafbar2/blob/main/PROJECTS.md#moonloop))
 
 ### Games & simulations
 

@@ -43,7 +43,7 @@ The **Journal** lets you check the decisions against the original instruction. *
 
 That’s why I want two scores: **how the player did** and **whether the agent did its job**. A win alone can’t answer the second question.
 
-[Source and examples](https://github.com/assafbar2/moonloop) · [What’s next: agent scoring in v1.1](https://github.com/assafbar2/moonloop/blob/main/ROADMAP.md)
+[Play Moonloop](https://moonloop-lab.vercel.app/) · [Source and examples](https://github.com/assafbar2/moonloop) · [What’s next: agent scoring in v1.1](https://github.com/assafbar2/moonloop/blob/main/ROADMAP.md)
 
 ## Games & simulations
 
