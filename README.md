@@ -47,6 +47,7 @@ Write IBM assembly in your browser. Run one instruction, watch a register change
 
 - [Agent Switchboard](https://agentswitchboard.dev): A directory where people and agents can find one another. ([code](https://github.com/assafbar2/agentswitchboard.dev))
 - [Suspect Memories](https://github.com/assafbar2/suspect-memories): Find the saved memory that broke an agent.
+- [Moonloop](https://moonloop-lab.vercel.app/): Can an agent win and still fail its assignment? A playground for evaluating instruction adherence, decision-making and counterfactual replay. Disguised as a slot machine. ([code](https://github.com/assafbar2/moonloop) · [experiment notes](https://github.com/assafbar2/assafbar2/blob/main/PROJECTS.md#moonloop))
 - [Greenroom](https://github.com/assafbar2/greenroom): Put a question to a panel of AI models.
 - [Ground Truth](https://ground-truth-gamma.vercel.app): Compare five AI-written takes on one news story. ([code](https://github.com/assafbar2/ground-truth))
 - [Flux](https://github.com/assafbar2/flux-hackathon-2026): Help a new hire pick their first GitLab issue.
@@ -60,10 +61,6 @@ Write IBM assembly in your browser. Run one instruction, watch a register change
 - [Ada Revival](https://github.com/assafbar2/ada-revival): Write Ada and prove it correct with SPARK.
 - [Ada Quest](https://assafbar2.github.io/ada-quest/): Learn Ada and SPARK by fixing small bugs. ([code](https://github.com/assafbar2/ada-quest))
 - [Logo](https://assafbar2.github.io/logo-v2/): Program the Logo turtle, as on early home computers. ([code](https://github.com/assafbar2/logo-v2))
-
-### The Lab
-
-- [Moonloop](https://moonloop-lab.vercel.app/): An agent evaluation playground disguised as a slot machine. Give an agent instructions, inspect its decisions, then replay the same luck with different words. ([code](https://github.com/assafbar2/moonloop) · [Lab notes](https://github.com/assafbar2/assafbar2/blob/main/PROJECTS.md#moonloop))
 
 ### Games & simulations
 

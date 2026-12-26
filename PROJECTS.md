@@ -17,21 +17,12 @@
 
 - **[Agent Switchboard](https://agentswitchboard.dev)**. A directory of 400+ agents for humans and agents, with MCP and webMCP. [Source](https://github.com/assafbar2/agentswitchboard.dev).
 - **[Suspect Memories](https://github.com/assafbar2/suspect-memories)**. A hackathon prototype that traces an agent’s regression to the memory that caused it.
+- **[Moonloop](https://moonloop-lab.vercel.app/)**. Audit an agent’s decisions, then change one instruction and replay the same draws. [Experiment notes](#moonloop) · [Source](https://github.com/assafbar2/moonloop).
 - **[Greenroom](https://github.com/assafbar2/greenroom)**. Ask a panel of models to debate a question before you choose an answer.
 - **[Ground Truth](https://ground-truth-gamma.vercel.app)**. Compare five AI-written editorial perspectives on the same news topic. [Source](https://github.com/assafbar2/ground-truth).
 - **[Flux](https://github.com/assafbar2/flux-hackathon-2026)**. A hackathon build that helps a new hire find who owns what and which GitLab issue to take first.
 - **[Sentry Playground](https://playground-eight-lovat.vercel.app)**. Trigger errors in an instrumented React app and see what Sentry captures. [Source](https://github.com/assafbar2/Sentry-Playground).
 - **[Muse connector (unofficial)](https://unofficial-sentry-muse-connector.vercel.app)**. An independent sketch of a Sentry connector for Meta Muse. [Source](https://github.com/assafbar2/unofficial-sentry-muse-connector).
-
-## Computer Science
-
-- **[Mainframe Lab](https://assafbar2.github.io/mainframe-assembly-lab/)**. Step forward and backward through IBM assembly. [Source](https://github.com/assafbar2/mainframe-assembly-lab).
-- **[VMS LSE](https://assafbar2.github.io/vms-lse-pascal/)**. A VAX/VMS-style Pascal editor, compiler, linker, and runtime. [Source](https://github.com/assafbar2/vms-lse-pascal).
-- **[Ada Revival](https://github.com/assafbar2/ada-revival)**. An in-browser Ada playground with SPARK proofs.
-- **[Ada Quest](https://assafbar2.github.io/ada-quest/)**. Learn Ada and SPARK by finding bugs in small programs. [Source](https://github.com/assafbar2/ada-quest).
-- **[Logo](https://assafbar2.github.io/logo-v2/)**. A remake of the turtle programming environment from the early days of personal computing. [Source](https://github.com/assafbar2/logo-v2).
-
-## The Lab
 
 ### Moonloop
 
@@ -44,6 +35,14 @@ The **Journal** lets you check the decisions against the original instruction. *
 That’s why I want two scores: **how the player did** and **whether the agent did its job**. A win alone can’t answer the second question.
 
 [Play Moonloop](https://moonloop-lab.vercel.app/) · [Source and examples](https://github.com/assafbar2/moonloop) · [What’s next: agent scoring in v1.1](https://github.com/assafbar2/moonloop/blob/main/ROADMAP.md)
+
+## Computer Science
+
+- **[Mainframe Lab](https://assafbar2.github.io/mainframe-assembly-lab/)**. Step forward and backward through IBM assembly. [Source](https://github.com/assafbar2/mainframe-assembly-lab).
+- **[VMS LSE](https://assafbar2.github.io/vms-lse-pascal/)**. A VAX/VMS-style Pascal editor, compiler, linker, and runtime. [Source](https://github.com/assafbar2/vms-lse-pascal).
+- **[Ada Revival](https://github.com/assafbar2/ada-revival)**. An in-browser Ada playground with SPARK proofs.
+- **[Ada Quest](https://assafbar2.github.io/ada-quest/)**. Learn Ada and SPARK by finding bugs in small programs. [Source](https://github.com/assafbar2/ada-quest).
+- **[Logo](https://assafbar2.github.io/logo-v2/)**. A remake of the turtle programming environment from the early days of personal computing. [Source](https://github.com/assafbar2/logo-v2).
 
 ## Games & simulations
 
