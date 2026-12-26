@@ -43,6 +43,8 @@ The **Journal** lets you check the decisions against the original instruction. *
 
 That’s why I want two scores: **how the player did** and **whether the agent did its job**. A win alone can’t answer the second question.
 
+[Source and examples](https://github.com/assafbar2/moonloop) · [What’s next: agent scoring in v1.1](https://github.com/assafbar2/moonloop/blob/main/ROADMAP.md)
+
 ## Games & simulations
 
 - **[Swarm](https://github.com/assafbar2/swarm)**. A 24-month customer-base simulation drawn as one continuous hand-drawn line: hatch up to 2,000 synthetic builders, make product or pricing moves, survive external shocks, and get a final report card.
