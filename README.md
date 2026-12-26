@@ -61,6 +61,10 @@ Write IBM assembly in your browser. Run one instruction, watch a register change
 - [Ada Quest](https://assafbar2.github.io/ada-quest/): Learn Ada and SPARK by fixing small bugs. ([code](https://github.com/assafbar2/ada-quest))
 - [Logo](https://assafbar2.github.io/logo-v2/): Program the Logo turtle, as on early home computers. ([code](https://github.com/assafbar2/logo-v2))
 
+### The Lab
+
+- [Moonloop](https://github.com/assafbar2/assafbar2/blob/main/PROJECTS.md#moonloop): An agent evaluation playground disguised as a slot machine. Give an agent instructions, inspect its decisions, then replay the same luck with different words.
+
 ### Games & simulations
 
 - [Swarm](https://github.com/assafbar2/swarm): Simulate 2,000 synthetic customers over 24 months and watch the floor react.
