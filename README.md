@@ -1,6 +1,6 @@
 I run global technical support for a developer platform.
 The public work is the operating system: the book, the evals, the evidence checks.
-QueueLab is a measured lab result: 0/60 to 53/60 on held-out fictional cases. It is not a customer-impact claim.
+QueueLab is a measured lab result: 0/60 to 53/60 on held-out fictional cases.
 [barnir.co](https://barnir.co)
 
 ## Selected work
