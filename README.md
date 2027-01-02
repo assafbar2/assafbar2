@@ -1,3 +1,8 @@
+I run global technical support for a developer platform.
+The public work is the operating system: the book, the evals, the evidence checks.
+QueueLab is a measured lab result: 0/60 to 53/60 on held-out fictional cases. It is not a customer-impact claim.
+[barnir.co](https://barnir.co)
+
 ## Selected work
 
 ### The Support Machine
@@ -8,14 +13,6 @@ The playbook, the science, quality and correctness evaluations, humans in the lo
 
 [Read the Second Edition](https://assafbar2.github.io/the-support-machine/book.html) · [Install the AI skill and chat with the book](https://assafbar2.github.io/the-support-machine/skill.html) · [Code](https://github.com/assafbar2/the-support-machine)
 
-### NominalX
-
-*Sales says the account is green. Nothing is nominal until telemetry proves it.*
-
-Enterprise deployments still run on 90-row spreadsheets between deal close and live support. NominalX replaces them with a zero-LLM, three-gate flight-readiness system built for SEs, FDEs, TAMs, and Support: **Flight Check** diffs what was sold against staging with non-waivable hard stops on auth and residency, **Static Fire** injects seven real failure modes until corruption hits 0%, and **Crew Drill** runs timed outage drills before signing a SHA-256 handover dossier and Day-1 runbook. Runs as a real CLI or right in the browser with no sign-up.
-
-[Launch Mission Control](https://nominalx.vercel.app) · [Thesis](https://github.com/assafbar2/nominalX/blob/main/THESIS.md) · [Code](https://github.com/assafbar2/nominalX)
-
 ### QueueLab
 
 *Most AI support demos wrap a giant model. I fine-tuned a 1.7B model on Apple Silicon to stop guessing and check the records first.*
@@ -24,20 +21,31 @@ Built as an open-source companion to *The Support Machine*, QueueLab pairs a det
 
 [Watch the before-and-after replay](https://assafbar2.github.io/queuelab/post-training/) · [Measured scorecard](https://github.com/assafbar2/queuelab/blob/main/reports/post-training-2026-11-20/README.md#measured-results) · [Code](https://github.com/assafbar2/queuelab)
 
-### Mainframe Lab
+### Promise Ledger
 
-Write IBM assembly in your browser. Run one instruction, watch a register change, then step backward to see exactly what it did.
+Checks whether a customer can actually use what shipped. Built, enabled, and verified are three facts.
 
-[Open the lab](https://assafbar2.github.io/mainframe-assembly-lab/) · [Code](https://github.com/assafbar2/mainframe-assembly-lab)
+Engineering can close the ticket. The changelog can say the feature is generally available. The customer can still be blocked. Promise Ledger checks the original promise against the evidence, and a human approves the update before anything sends.
+
+[Try it live](https://promise-ledger-chi.vercel.app/app) · [Code](https://github.com/assafbar2/promise-ledger)
+
+### Support Machine evals
+
+Eval harness for The Support Machine skill: function checks, pass@k, versioned judge.
+
+Fifteen operator traps, deterministic checks, and a versioned judge. The question is whether loading the skill stops a model from falling into those traps.
+
+[Code](https://github.com/assafbar2/support-machine-evals)
 
 ## Projects by subject
 
 ### Customer success & support
 
 - [The Support Machine](https://assafbar2.github.io/the-support-machine/): A field guide to running AI support. ([code](https://github.com/assafbar2/the-support-machine))
-- [NominalX](https://nominalx.vercel.app): Zero-LLM, three-gate flight-readiness system for enterprise deployments: Flight Check, Static Fire, Crew Drill, and signed handover dossiers. ([code](https://github.com/assafbar2/nominalX))
 - [QueueLab](https://assafbar2.github.io/queuelab/post-training/): Open-source support post-training experiment and companion to *The Support Machine* (SmolLM2 1.7B: 0/60 to 53/60 evidence-backed decisions). ([code](https://github.com/assafbar2/queuelab))
-- [Promise Ledger](https://promise-ledger-chi.vercel.app/app): Check whether a customer can use what shipped. ([code](https://github.com/assafbar2/promise-ledger))
+- [Promise Ledger](https://promise-ledger-chi.vercel.app/app): Checks whether a customer can actually use what shipped. Built, enabled, and verified are three facts. ([code](https://github.com/assafbar2/promise-ledger))
+- [Support Machine evals](https://github.com/assafbar2/support-machine-evals): Eval harness for The Support Machine skill: function checks, pass@k, versioned judge.
+- [NominalX](https://nominalx.vercel.app): Zero-LLM, three-gate flight-readiness system for enterprise deployments: Flight Check, Static Fire, Crew Drill, and signed handover dossiers. ([code](https://github.com/assafbar2/nominalX))
 - [RECEIPT](https://github.com/assafbar2/receipt): Check what an agent did before retrying.
 - [Stage Manager (CALL-E)](https://assafbar2.github.io/customer-success-voice-signal-hackathon/): Call the account owner when a decision can’t wait. ([code](https://github.com/assafbar2/customer-success-voice-signal-hackathon))
 - [fcli](https://github.com/assafbar2/fcli): Test Fin answers and triage Intercom tickets from the terminal.
@@ -45,7 +53,7 @@ Write IBM assembly in your browser. Run one instruction, watch a register change
 
 ### AI & developer tools
 
-- [Agent Switchboard](https://agentswitchboard.dev): A directory where people and agents can find one another. ([code](https://github.com/assafbar2/agentswitchboard.dev))
+- [Agent Switchboard](https://agentswitchboard.dev): A directory of 1,606 agents, MCP servers, and agent tools. ([code](https://github.com/assafbar2/agentswitchboard.dev))
 - [Suspect Memories](https://github.com/assafbar2/suspect-memories): Find the saved memory that broke an agent.
 - [Moonloop](https://moonloop-lab.vercel.app/): Can an agent win and still fail its assignment? A playground for evaluating instruction adherence, decision-making and counterfactual replay. Disguised as a slot machine. ([code](https://github.com/assafbar2/moonloop) · [experiment notes](https://github.com/assafbar2/assafbar2/blob/main/PROJECTS.md#moonloop))
 - [Greenroom](https://github.com/assafbar2/greenroom): Put a question to a panel of AI models.
